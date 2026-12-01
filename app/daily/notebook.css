@@ -140,3 +140,13 @@ main:has(> .grove-notebook) { width: 77%; max-width: 96rem; padding: 0; margin: 
 .grove-panel > :first-child form > svg, .grove-panel input::placeholder { color: var(--ink); opacity: .78; }
 .grove-panel [data-rfd-draggable-id] .text-purple-600 { color: #693c77; font-weight: 500; }
 .dark .grove-panel [data-rfd-draggable-id] .text-purple-600 { color: #dcb8e8; }
+
+/* Rugged Iron Man / naturalist: olive and graphite framing, original ivy and flag untouched. */
+body:has(.grove-notebook) {
+  background-color: #3e3e2d;
+  background-blend-mode: luminosity, luminosity;
+}
+body:has(.grove-notebook) nav { background: linear-gradient(110deg,#37382a,#4a4a34 65%,#302e24); }
+.grove-notebook { --rule:#b8ad94; --ink:#302f26; }
+.dark .grove-notebook { --rule:#827463; --ink:#efe5ce; }
+.grove-focus:hover { background:#82795230; }
