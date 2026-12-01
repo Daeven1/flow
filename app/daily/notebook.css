@@ -75,7 +75,7 @@ body:has(.grove-notebook) nav, .grove-notebook {
   font-family: Georgia, "Times New Roman", serif;
 }
 body:has(.grove-notebook) nav { background: linear-gradient(110deg,#24160f,#302016 65%,#21140d); }
-body:has(.grove-notebook) nav a { color: #f7ead1; }
+body:has(.grove-notebook) nav > a { color: #f7ead1; }
 main:has(> .grove-notebook) { width: 77%; max-width: 96rem; padding: 0; margin: .18rem auto 1rem; }
 .grove-notebook {
   --ink: #352317;
